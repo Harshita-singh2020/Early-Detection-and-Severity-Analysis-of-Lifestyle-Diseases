@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart disease risk screening</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Heart disease risk screening</h1>
+  <p>Enter the readings from a clinical report. A stacked ensemble estimates the risk in your browser, and nothing you type is sent anywhere.</p>
+  <p class="warn">This is a student research project, not a medical device. It cannot diagnose or rule out heart disease. For chest pain or breathlessness, call emergency services (112 in India).</p>
+</header>
+<main>
+  <form id="form"><div id="fields"></div><button id="go" disabled>Estimate risk</button></form>
+  <section id="result" aria-live="polite"><p id="status">Fill in the form to see a result.</p></section>
+</main>
+<section>
+  <h2>Measured model performance</h2>
+  <div class="scroll"><table id="perf"></table></div>
+  <p id="cm"></p>
+</section>
+<footer>
+  <p>Early Detection and Severity Analysis of Lifestyle Diseases Using Stacked Ensemble Learning. Harshita Singh, Rasika Gupta and Krishna Mishra, Noida Institute of Engineering and Technology. Data: UCI Heart Disease (Cleveland).</p>
+</footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
